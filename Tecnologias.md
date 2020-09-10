@@ -1,11 +1,11 @@
 # Front-end
 
-javascript
-Nodejs
-react
+javascript  
+Nodejs  
+react  
 
 # Back-end
 
-Java
-springboot
-mysql
+Java  
+springboot  
+mysql  
