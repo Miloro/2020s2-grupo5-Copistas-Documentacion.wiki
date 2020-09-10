@@ -2,10 +2,10 @@
 
 javascript  
 Nodejs  
-react  
+React  
 
 # Back-end
 
 Java  
-springboot  
-mysql  
+Spring Boot  
+Mysql  
