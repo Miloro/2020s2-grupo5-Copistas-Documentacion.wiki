@@ -3,7 +3,7 @@
 Como 
 
 ## Casos de uso  
-<img src="https://raw.githubusercontent.com/Miloro/2020s2-grupo5-Copistas-Documentacion/master/imagenes/Casos_de_uso.png" />
+<img src="https://raw.githubusercontent.com/Miloro/2020s2-grupo5-Copistas-Documentacion/master/imagenes/casos-de-uso-entrga1.png" />
 
 `Como usuario quiero buscar un cliente por dni`   
 El usuario ingresa el dni de un cliente en un textbox, este retorna todos los clientes que tengan un titulo similar.
