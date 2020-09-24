@@ -10,3 +10,7 @@ El usuario ingresa el dni de un cliente en un textbox, este retorna todos los cl
 
 `Como usuario quiero crear la hoja de ruta de un libro`   
 El usuario apreta un boton desde el inicio , se abre un formulario donde el usuario carga todos los campos para crear una hoja de ruta con detalles del libro y estado del mismo.
+
+`Como usuario quiero crear un cliente`
+
+`Como usuario quiero crear un libro`  
