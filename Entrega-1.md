@@ -12,5 +12,7 @@ El usuario ingresa el dni de un cliente en un textbox, este retorna todos los cl
 El usuario apreta un boton desde el inicio , se abre un formulario donde el usuario carga todos los campos para crear una hoja de ruta con detalles del libro y estado del mismo.
 
 `Como usuario quiero crear un cliente`
+El usuario desde la página de inicio, al iniciar una nueva hoja de ruta , puede llenar el formulario con los campos necesarios para crear un cliente nuevo.
 
-`Como usuario quiero crear un libro`  
+`Como usuario quiero crear un libro` 
+El usuario desde la página de inicio, al iniciar una nueva hoja de ruta , puede llenar el formulario con los campos necesarios para crear un libro nuevo. 
