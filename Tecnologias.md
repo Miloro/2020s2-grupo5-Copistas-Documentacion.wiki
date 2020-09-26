@@ -3,9 +3,13 @@
 javascript  
 Nodejs  
 React  
+Bootstrap
 
 # Back-end
 
 Java  
 Spring Boot  
-Mysql  
+
+# Base de datos
+
+Mysql
