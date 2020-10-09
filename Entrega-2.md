@@ -1,1 +1,1 @@
-![](file:///home/fernando/Descargas/WhatsApp%20Image%202020-10-09%20at%2015.35.02.jpeg)
+..
