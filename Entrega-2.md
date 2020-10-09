@@ -12,3 +12,8 @@ El usuario desde la página de inicio, al iniciar una nueva hoja de ruta , puede
 
 `Como usuario quiero crear un libro` 
 El usuario desde la página de inicio, al iniciar una nueva hoja de ruta , puede llenar el formulario con los campos necesarios para crear un libro nuevo. 
+
+`Como usuario quiero ver estadistícas sobre libros pagados, idioma de los libros, sexo de los clientes y estado de los libros`
+El usuario desde la página de dashboards, puede 5 gráficos sobre libros pagados y no pagados, clientes mujeres u hombres y los idiomas pedidos de los libros para traducir. 
+
+ 
