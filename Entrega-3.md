@@ -1,1 +1,1 @@
-![](file:///home/fernando/Descargas/casos.jpg)
+![](/home/fernando/Descargas/casos.jpg)
