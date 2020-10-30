@@ -1,0 +1,1 @@
+![](file:///home/fernando/Descargas/casos.jpg)
