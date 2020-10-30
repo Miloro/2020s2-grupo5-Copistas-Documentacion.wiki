@@ -15,3 +15,6 @@ El usuario desde la página de inicio, al iniciar una nueva hoja de ruta , puede
 
 `Como usuario quiero ver estadísticas sobre libros pagados, idioma de los libros, sexo de los clientes y estado de los libros`
 El usuario desde la página de dashboards, puede 5 gráficos sobre libros pagados y no pagados, clientes mujeres u hombres y los idiomas pedidos de los libros para traducir. 
+
+`Como usuario quiero poder loguearme` 
+El usuario debe loguarse en el inicio para entrar a la aplicación.
